@@ -1,0 +1,22 @@
+{
+  "topic": "test",
+  "slug": "2025-10-06-test-newsletter",
+  "subject": "Test Newsletter from curl",
+  "content_json": {
+    "intro": {
+      "kicker": "Test run"
+    },
+    "sections": [
+      {
+        "type": "lead",
+        "title": "Hello world",
+        "items": [
+          {
+            "summary_md": "Testing newsletter post!"
+          }
+        ]
+      }
+    ],
+    "outro_md": "Goodbye from curl."
+  }
+}
